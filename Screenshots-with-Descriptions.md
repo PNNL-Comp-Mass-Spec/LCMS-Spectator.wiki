@@ -1,3 +1,10 @@
+## Loading MS-GF+ Results
+[[/images/screenshots/LoadingMSGFPlusData1.png|alt="Selecting MS-GF+ Data Files"]]
+
+[[/images/screenshots/LoadingMSGFPlusData2.png|alt="PBF Indexing in Progress"]]
+
+[[/images/screenshots/BrowsingMSGFPlusData.png|alt="Browsing MS-GF+ Identifications"]]
+
 ## XIC View
 [[/images/screenshots/XIC_View.JPG|alt="XIC View screenshot with descriptions"]]
 
