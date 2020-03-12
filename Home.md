@@ -11,7 +11,8 @@ To visualize peptides identified by MS-GF+, select "Open Id File" on the main sc
 Alternatively, use "Open Data Set" on the main screen. On the next window select:
 * The instrument data file (.raw or .mzML)
 * The MS-GF+ results file (.mzid or .mzid.gz)
-* The FASTA file (protein sequences)
+* Optional: The FASTA file (protein sequences)
+
 Leave the "Parameter File" and "Feature File" textboxes empty
 
 ## Loading MSPathFinder results
